@@ -1,3 +1,8 @@
+软件版本：
+* HUE 3.11
+* HDP 2.5.0
+* Ambari 2.4.1.0
+
 官方文档：http://gethue.com/hadoop-hue-3-on-hdp-installation-tutorial/
 
 1. Custome hdfs-site.xml
@@ -10,3 +15,5 @@
       <name>hadoop.proxyuser.hue.groups</name>
       <value>*</value>
  </property>
+
+2. 
