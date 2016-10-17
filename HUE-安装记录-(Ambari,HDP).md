@@ -17,8 +17,8 @@
  </property>
 ``````
 
-1. start hbase ThriftServer
+2. start hbase ThriftServer
 ``````
 ./bin/hbase-daemon.sh start thrift
 ``````
-1.
+3.
