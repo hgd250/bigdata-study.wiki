@@ -45,7 +45,7 @@ Query OK, 0 rows affected (0.00 sec)
 mysql -uhue -h192.168.0.1(mysqlserver) -p huepassword < hue.mysql.sql
 ```
 
-### 启支HUE
+### 启动HUE
 ```
 /usr/local/hue/build/env/bin/supervisor -d
 ```
