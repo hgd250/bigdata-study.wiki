@@ -23,6 +23,7 @@
 `````
 
 * 修改文件权限 
+
 ```chown -R hue.hue hue```
 
 * SQLITE_NOT_FOR_PRODUCTION_USE> 	
