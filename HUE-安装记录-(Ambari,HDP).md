@@ -5,7 +5,7 @@
 
 官方文档：http://gethue.com/hadoop-hue-3-on-hdp-installation-tutorial/
 
-1. Custome hdfs-site.xml
+* Custome hdfs-site.xml
 ``````
  <property>
       <name>hadoop.proxyuser.hue.hosts</name>
@@ -17,12 +17,15 @@
  </property>
 ``````
 
-2. start hbase ThriftServer
+* start hbase ThriftServer
 `````
 ./bin/hbase-daemon.sh start thrift
 `````
 
-3.SQLITE_NOT_FOR_PRODUCTION_USE> 	
+* 修改文件权限 
+```chown -R hue.hue hue```
+
+* SQLITE_NOT_FOR_PRODUCTION_USE> 	
 
 ```
 mysql> create database hue;
