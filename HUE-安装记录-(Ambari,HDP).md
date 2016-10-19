@@ -34,7 +34,10 @@ Query OK, 1 row affected (0.01 sec)
 mysql> grant all on hue.* to 'hue'@'%' identified by 'huepassword';
 Query OK, 0 rows affected (0.00 sec)
 ```
-download mysql compatible sql file [hue.mysql.sql](https://github.com/hgd250/bigdata-study/blob/master/hue.mysql.sql)
+使用GUI工具从sqlite数据库文件desktop.db导出DDL语句，并做Mysql兼容性修改如：
+1.去掉双引号 2.字段名中有mysql关键字加反引号``，如value,key,to,desc等 3.primary key 增加auto_increment
+
+可以直接下载已经做完兼容性修改的Sql文件： [hue.mysql.sql](https://github.com/hgd250/bigdata-study/blob/master/hue.mysql.sql)
 
 import to mysql database
 ```
