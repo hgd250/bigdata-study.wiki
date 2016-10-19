@@ -31,6 +31,13 @@
 ```
 mysql> create database hue;
 Query OK, 1 row affected (0.01 sec)
-mysql> grant all on hue.* to 'hue'@'%' identified by 'hue';
+mysql> grant all on hue.* to 'hue'@'%' identified by 'huepassword';
 Query OK, 0 rows affected (0.00 sec)
 ```
+download mysql compatible sql file [hue.mysql.sql](https://github.com/hgd250/bigdata-study/blob/master/hue.mysql.sql)
+
+import to mysql database
+```
+mysql -uhue -h192.168.0.1(mysqlserver) -p huepassword < hue.mysql.sql
+```
+
