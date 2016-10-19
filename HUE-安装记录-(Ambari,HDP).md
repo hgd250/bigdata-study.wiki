@@ -21,3 +21,12 @@
 `````
 ./bin/hbase-daemon.sh start thrift
 `````
+
+3.SQLITE_NOT_FOR_PRODUCTION_USE> 	
+
+```
+mysql> create database hue;
+Query OK, 1 row affected (0.01 sec)
+mysql> grant all on hue.* to 'hue'@'%' identified by 'hue';
+Query OK, 0 rows affected (0.00 sec)
+```
