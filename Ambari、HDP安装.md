@@ -2,4 +2,10 @@
 
 ##注意hosts文件
 去掉无用的绑定项，尤其注意localhost等。
- 
+
+##Ambari配置文件
+```vi /etc/ambari-server/conf/ambari.properties```
+修改访问端口
+```
+client.api.port=80
+```
