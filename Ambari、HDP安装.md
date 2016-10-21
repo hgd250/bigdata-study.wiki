@@ -4,8 +4,8 @@
 去掉无用的绑定项，尤其注意localhost等。
 
 ##Ambari配置文件
-```vi /etc/ambari-server/conf/ambari.properties```
-修改访问端口
 ```
+修改访问端口
+vi /etc/ambari-server/conf/ambari.properties
 client.api.port=80
 ```
