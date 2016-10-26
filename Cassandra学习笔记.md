@@ -9,3 +9,5 @@ cassandra -f
 ``` shell
 bin/cassandra
 ```
+##数据模型(Data modeling)
+###数据定义(Data definition)
