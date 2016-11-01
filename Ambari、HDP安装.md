@@ -46,5 +46,12 @@ ntpstat
 ntpq -p
 ```
 
+##配置Repository
+``` shell
+wget -nv http://public-repo-1.hortonworks.com/ambari/centos7/2.x/updates/2.4.1.0/ambari.repo -O /etc/yum.repos.d/ambari.repo
+yum install -y ambari-server
+```
+
+
 
 
