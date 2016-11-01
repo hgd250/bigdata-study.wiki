@@ -41,7 +41,10 @@ vi /etc/ntp.conf
 server n1.c1.bdc
 ```
 使用ntpstat 测试运行状态
-
+``` shell
+ntpstat 
+ntpq -p
+```
 
 
 
