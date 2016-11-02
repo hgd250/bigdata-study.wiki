@@ -57,7 +57,8 @@ yum install -y ambari-server
 ambari-server setup
 ambari-server start
 ```
-登录http://localhost:8080/
+登录http://localhost:8080/  
+confirm host
 ```shell
 #输入ambari-server节点的private key 
 #修改文件权限
