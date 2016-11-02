@@ -52,6 +52,16 @@ wget -nv http://public-repo-1.hortonworks.com/ambari/centos7/2.x/updates/2.4.1.0
 yum install -y ambari-server
 ```
 
-
+##Ambari安装
+```shell
+ambari-server setup
+ambari-server start
+```
+登录http://localhost:8080/
+```shell
+#输入ambari-server节点的private key 
+#修改文件权限
+chmod 777 /var/lib/ambari-agent/data
+```
 
 
