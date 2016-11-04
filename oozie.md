@@ -17,4 +17,6 @@ outputDir=map-reduce
 ###run
 ```shell
   oozie job -oozie http://oozieserver:11000/oozie -config examples/apps/shell/job.properties -run
+  oozie job -oozie http://oozieserver:11000/oozie -config examples/apps/map-reduce/job.properties -run
+
 ```
