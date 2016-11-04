@@ -13,3 +13,8 @@ oozie.wf.application.path=${nameNode}/user/${user.name}/${examplesRoot}/apps/map
 outputDir=map-reduce
 
 ```
+
+###run
+```shell
+  oozie job -oozie http://n1.c1.bdc:11000/oozie -config examples/apps/shell/job.properties -run
+```
