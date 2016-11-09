@@ -26,3 +26,14 @@ server 3.asia.pool.ntp.org iburst
 ntpstat 
 ntpq -p
 ```
+
+
+###修改时间 
+```shell
+#关闭自动更新才可修改时间 
+timedatectl set-ntp 0
+timedatectl set-time "2016-11-09 11:09:30"
+#重新启动
+timedatectl set-ntp 1
+
+```
