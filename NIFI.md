@@ -13,5 +13,7 @@ Nifi是一个易用、强大和可靠处理和分发数据的系统。
 4. Controller Nifi后台控制中心，里面记录Process如何连接、管理、分配线程。
 5.Process Group 定义一组Processer和connections,并且能过Input ports接受数据，Output port输出数据。借此可以通过将其他数据简单的组合的方式定义新的组件。
 
+#Nifi 架构
+![Nifi Architecture](http://nifi.apache.org/docs/nifi-docs/html/images/zero-master-node.png)
 
 
