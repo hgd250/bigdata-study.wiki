@@ -15,5 +15,5 @@ Nifi是一个易用、强大和可靠处理和分发数据的系统。
 
 #Nifi 架构
 ![Nifi Architecture](http://nifi.apache.org/docs/nifi-docs/html/images/zero-master-node.png)
-
+![Cluster Architeture](http://nifi.apache.org/docs/nifi-docs/html/images/zero-master-cluster.png)
 
