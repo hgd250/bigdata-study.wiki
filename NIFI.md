@@ -17,3 +17,24 @@ Nifi是一个易用、强大和可靠处理和分发数据的系统。
 ![Nifi Architecture](http://nifi.apache.org/docs/nifi-docs/html/images/zero-master-node.png)
 ![Cluster Architeture](http://nifi.apache.org/docs/nifi-docs/html/images/zero-master-cluster.png)
 
+# Nifi 特性
+##Flow management
+1.可靠传输，通过WAL与Conent repository实现，高速率事务，高效负载等
+2.Data buffering w/Back pressure/Pressure release
+通过队列实现数据缓冲，控制队列的容量来做反向压力，通过数据过期时间来做压力释放。
+3.优先级队列，Nifi的缓冲队列支持定义不同的优先级来处理缓冲的消息，older first,newer first,或其他。
+##易用
+1.可视化操作界面
+2.支持模板
+3.数据回溯
+##安全
+1.系统间可能 通过SSl等加密
+2.用户也可以SSL等 
+3.多租户管理
+
+##灵活扩展
+1.scale-out 可以采用集群方式。
+2.scaleup&down 通过控制线程并发数来实现
+
+
+
