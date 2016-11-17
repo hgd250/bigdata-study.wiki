@@ -7,7 +7,7 @@ Nifi是一个易用、强大和可靠处理和分发数据的系统。
 通俗的理解：Nifi里面提供了很多现成的功能组件，还有一个简单易操作的Web UI,仅通过拖拽这些组件即可以完成数据流处理。并且各组件间的数据流通是通过queue来交互，通这个queue能够实现可靠性,可以为不同处理速度的组件buffer数据,实现back pressure特性。我觉得是一个非常不错的数据处理清洗的工具，也可做为ETL来用。
 
 #基本概念
-1. FlowFile 代表一个单位的数据流，即数据流的最小单位，系统内各组件之间流动的数据，Nifi会以KV的形式跟踪数据流动。
+1. FlowFile 代表一个单位的数据流，即数据流的最小单位，系统内各组件之间流动的数据，Nifi会以KV的形式跟踪数据流动。FlowFile由两部分组成：属性和内容。属性是用来描述用户数据的KV对，而内容是用户的数据。
 2. Processor 处理器，Nifi中最核心的组件，所有的数据流路由，转换，系统间适配等工作都是在processor中完成。Processor可以读取FlowFile属性和其Content stream,Processor在一次执行中可以处理零个或多个FlowFile,并且这次执行的结果要么commit，要么rollback.
 3. Connection 用来连接两个Processor的管道，以队列的形式的来为不同的processor提供信息交换，因为这种队列的形式，就天然可以做为缓冲两个procesor以不同的速率工作。并且这些队列中的消息还可以动态调整优先级，可以设定Queue的上限，然后可以解决back pressure.
 4. Controller Nifi后台控制中心，里面记录Process如何连接、管理、分配线程。
