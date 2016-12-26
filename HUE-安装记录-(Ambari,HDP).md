@@ -56,3 +56,11 @@ mysql -uhue -h192.168.0.1(mysqlserver) -p huepassword < hue.mysql.sql
 ```
 /usr/local/hue/build/env/bin/supervisor -d
 ```
+
+
+###报错1
+```
+Cannot access: /user/hue. Note: you are a Hue admin but not a HDFS superuser, "hdfs" or part of HDFS supergroup, "hdfs".
+```
+解决办法：hdfs用户未设置成功。通过ambari中配置修改。
+
