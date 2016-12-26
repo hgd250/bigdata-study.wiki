@@ -26,6 +26,13 @@
 
 ```chown -R hue.hue hue```
 
+
+###desktop.secret
+```shell
+vi hue/desktop/conf/hue.ini
+secret_key=xxxxxx
+```
+
 ###SQLITE_NOT_FOR_PRODUCTION_USE> 	
 
 ```
