@@ -14,4 +14,8 @@ PyCharm2016.2专业版注册码 [注册码地址](http://blog.csdn.net/u01009833
 ###Linux
 1)pip install
 参见：https://pip.pypa.io/en/latest/installing/
-2)
+2)pip 升级
+```shell
+#windows10升级失败，以管理员身份运行CMD
+python -m pip install -U pip
+```
